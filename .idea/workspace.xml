@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="87a022d6-411d-4e97-be27-17262a88c3db" name="변경" comment="">
+      <change afterPath="$PROJECT_DIR$/../../과제/slp/build_text_from_split.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../과제/slp/eval_saved_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../과제/slp/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../과제/slp/train_with_features.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../과제/slp/read_cha.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../과제/slp/read_cha.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../과제/slp/split_enni.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../과제/slp/split_enni.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../과제/slp/split_gillam.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../과제/slp/split_gillam.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../과제/slp/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../과제/slp/utils.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../과제/slp" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Doyun-coding"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ssuai/slp.git",
+    "accountId": "d3ceee34-7798-472a-84c0-c2425c07325f"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="36k4Dse9X36GXUZyZd5nfH5cJkO" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="디폴트 작업">
+      <changelist id="87a022d6-411d-4e97-be27-17262a88c3db" name="변경" comment="" />
+      <created>1765537118378</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765537118378</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -1,6 +1,8 @@
 from pathlib import Path
 import pandas as pd
 
+# split_enni.py
+
 corpus_name = 'ENNI'
 
 

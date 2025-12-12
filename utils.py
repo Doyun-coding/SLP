@@ -3,6 +3,8 @@ from pathlib import Path
 from typing import List
 from dataclasses import dataclass
 
+# utils.py
+
 def count_utterance_by_speaker(cha_file: str) -> dict:
     """
     실제 발화한 화자만 반환 (0 발화 제외)
